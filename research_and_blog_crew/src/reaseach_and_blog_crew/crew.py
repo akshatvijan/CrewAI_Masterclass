@@ -16,6 +16,7 @@ class ResearchAndBlogCrew():
     tasks_config = "config/tasks.yaml"
     
     # ============= Agents ====================
+    #agent name same rkhna hai as yaml
     @agent
     def report_generator(self) -> Agent:
         return Agent(
@@ -30,6 +31,7 @@ class ResearchAndBlogCrew():
         
     # ============== Tasks ===========================
     # order of task definition matters
+    #task name same rkhna hai as yaml
     @task
     def report_task(self) -> Task:
         return Task(
